@@ -2,7 +2,7 @@
 Glyphbar
 
 <p align="center">
-  **A fresh look for your Samsung One UI status bar.**
+  <b>A fresh look for your Samsung One UI status bar.</b>
 </p><p align="center">
   
 </p><p align="center">
@@ -68,5 +68,5 @@ Found a bug or have a suggestion?
 ---
 
 <p align="center">
-  **Glyphbar — Make your status bar yours.**
+  <b>Glyphbar — Make your status bar yours.</b>
 </p>
