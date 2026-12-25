@@ -1,3 +1,4 @@
+![Glyphbar showcase](showcase.png)
 Glyphbar
 
 <p align="center">
