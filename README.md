@@ -3,7 +3,7 @@ Glyphbar
 <p align="center">
   **A fresh look for your Samsung One UI status bar.**
 </p><p align="center">
-  <img src="assets/glyphbar-banner.png" width="100%" alt="Glyphbar – Custom One UI Status Bar Icons">
+  
 </p><p align="center">
   <b>Customize. Personalize. Stand Out.</b>
 </p>Glyphbar is an LSPosed module that brings alternative status bar icons to Samsung One UI.
