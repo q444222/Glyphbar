@@ -180,12 +180,12 @@ public final class GlyphBattery {
             fill = CHARGING;          // teal
         } else if (powerSave) {
             fill = POWER_SAVE;        // unchanged power saving colour
-        } else if (level > 70) {
-            fill = LEVEL_HIGH;        // green: 71-100%
-        } else if (level >= 20) {
-            fill = LEVEL_MEDIUM;      // yellow: 20-70%
+        } else if (level > 40) {
+            fill = LEVEL_HIGH;        // green: 41-100%
+        } else if (level > 20) {
+            fill = LEVEL_MEDIUM;      // yellow: 21-40%
         } else {
-            fill = ERROR;             // red: below 20%
+            fill = ERROR;             // red: 0-20%
         }
         // Dark digits stay readable on every coloured fill.
         int digits = alpha(-16777216, 0.75f);
