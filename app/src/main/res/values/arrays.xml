@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="xposedscope">
+        <item>com.android.systemui</item>
+    </array>
+    <array name="styles_data">
+        <item>Default</item>
+        <item>Bold</item>
+        <item>Boxed</item>
+        <item>Italic</item>
+        <item>Pill</item>
+        <item>Leaf</item>
+        <item>Slant</item>
+        <item>Slant outline</item>
+        <item>Hexagon</item>
+        <item>Glow box</item>
+        <item>Swoosh</item>
+        <item>Wave</item>
+        <item>Sparkle</item>
+        <item>Dotted ring</item>
+        <item>Underline</item>
+        <item>Stripes</item>
+        <item>Wing</item>
+        <item>Arrow</item>
+        <item>Crystal</item>
+        <item>Orbit</item>
+        <item>Royal</item>
+        <item>Pulse</item>
+        <item>Eco</item>
+        <item>Prism</item>
+        <item>Aurora</item>
+        <item>Halo</item>
+        <item>Spectrum</item>
+        <item>Waveform</item>
+        <item>Neon capsule</item>
+        <item>Diamond</item>
+        <item>Galaxy</item>
+        <item>Layered</item>
+        <item>Cyber tech</item>
+        <item>Rocket</item>
+        <item>Blade</item>
+        <item>Nature</item>
+        <item>Crown</item>
+        <item>Cat</item>
+        <item>Headphones</item>
+        <item>Flame</item>
+        <item>Bolt</item>
+        <item>Comet</item>
+        <item>Planet</item>
+        <item>Rocket</item>
+        <item>UFO</item>
+        <item>8-bit heart</item>
+        <item>Gem</item>
+        <item>Sword</item>
+        <item>Feather</item>
+        <item>Swirl</item>
+        <item>Web</item>
+        <item>Atom</item>
+        <item>Racing flag</item>
+        <item>Circuit</item>
+        <item>Chevron</item>
+        <item>Speed gauge</item>
+        <item>Alien</item>
+        <item>Astronaut</item>
+        <item>Panda</item>
+        <item>Paw</item>
+        <item>Hero shield</item>
+        <item>Masked face</item>
+        <item>Pirate skull</item>
+        <item>Leaf spiral</item>
+        <item>Claw marks</item>
+        <item>Winged crest</item>
+        <item>Hero helmet</item>
+        <item>Samurai helmet</item>
+        <item>Thunder wolf</item>
+        <item>Phoenix</item>
+    </array>
+    <array name="styles_signal">
+        <item>Default</item>
+        <item>Slim bars</item>
+        <item>Blocks</item>
+        <item>Triangle</item>
+        <item>Dots</item>
+        <item>Satellite</item>
+        <item>Acherus</item>
+        <item>AirrO</item>
+        <item>Aquarium</item>
+        <item>Aurora</item>
+        <item>Banana</item>
+        <item>Bars</item>
+        <item>Bold</item>
+        <item>Butterfly</item>
+        <item>Capsule</item>
+        <item>Circular</item>
+        <item>Danu</item>
+        <item>Dec</item>
+        <item>Deep</item>
+        <item>Dooted</item>
+        <item>Dora</item>
+        <item>Equal</item>
+        <item>Faint</item>
+        <item>Fan</item>
+        <item>Filled</item>
+        <item>Forlorn</item>
+        <item>Glummy</item>
+        <item>Heartbeat</item>
+        <item>Hollow</item>
+        <item>Huawei</item>
+        <item>Inside</item>
+        <item>IOS</item>
+        <item>IOS2</item>
+        <item>Japanese</item>
+        <item>Kai</item>
+        <item>Kolala</item>
+        <item>Lineal</item>
+        <item>Linedot</item>
+        <item>Nostalgic</item>
+        <item>Nothingdot</item>
+        <item>OOS</item>
+        <item>Plumby</item>
+        <item>PUI</item>
+        <item>Round</item>
+        <item>Scale</item>
+        <item>Sharp</item>
+        <item>Sneaky</item>
+        <item>Spiral</item>
+        <item>Wavy</item>
+        <item>Windows</item>
+        <item>Wing</item>
+        <item>Xperia</item>
+        <item>ZigZag</item>
+    </array>
+    <array name="styles_status">
+        <item>Default</item>
+        <item>Line</item>
+    </array>
+    <array name="styles_wifi">
+        <item>Default</item>
+        <item>Sleek arcs</item>
+        <item>Wedge</item>
+        <item>Acherus</item>
+        <item>AirrO</item>
+        <item>Aurora</item>
+        <item>Bars</item>
+        <item>Bold</item>
+        <item>Capsule</item>
+        <item>Circular</item>
+        <item>Dora</item>
+        <item>Faint</item>
+        <item>Filled</item>
+        <item>Forlorn</item>
+        <item>Glummy</item>
+        <item>Hollow</item>
+        <item>Inside</item>
+        <item>IOS</item>
+        <item>Japanese</item>
+        <item>Kai</item>
+        <item>Kolala</item>
+        <item>Lineal</item>
+        <item>Linedot</item>
+        <item>Nostalgic</item>
+        <item>Nothingdot</item>
+        <item>OOS</item>
+        <item>Plumby</item>
+        <item>PUI</item>
+        <item>Round</item>
+        <item>Scale</item>
+        <item>Sharp</item>
+        <item>Sneaky</item>
+        <item>Spiral</item>
+        <item>Wavy</item>
+        <item>Xperia</item>
+        <item>ZigZag</item>
+    </array>
+</resources>
