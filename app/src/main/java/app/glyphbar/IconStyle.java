@@ -11,6 +11,30 @@ public final class IconStyle {
     private static int status;
     private static int wifi;
 
+    /** Saved size in percent for this icon's group, limited to 70-130. */
+    public static int size(XModuleResources res, int id) {
+        try {
+            String name = res.getResourceEntryName(id);
+            String key;
+            if (name.startsWith("gb_ic_mobile_")) {
+                key = "size_signal";
+            } else if (name.startsWith("gb_ic_wifi_")) {
+                key = "size_wifi";
+            } else if (name.startsWith("gb_ic_5g_")) {
+                key = "size_5g";
+            } else if (name.startsWith("gb_ic_4g_") || name.startsWith("gb_ic_lte_")) {
+                key = "size_4g";
+            } else if (name.startsWith("gb_ic_alarm") || name.startsWith("gb_stat_sys_ringer_") || name.startsWith("gb_ic_qs_dnd")) {
+                key = "size_status";
+            } else {
+                return 100;
+            }
+            return Math.max(70, Math.min(130, new Prefs("app.glyphbar", "settings").getInt(key, 100)));
+        } catch (Throwable unused) {
+            return 100;
+        }
+    }
+
     private static boolean has(String str, String str2) {
         return str.startsWith(str2);
     }

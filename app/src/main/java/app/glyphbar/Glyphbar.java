@@ -1,5 +1,8 @@
 package app.glyphbar;
 
+import android.content.res.XResources;
+import android.graphics.drawable.Drawable;
+
 import android.content.res.XModuleResources;
 import android.util.Log;
 import de.robv.android.xposed.IXposedHookInitPackageResources;
@@ -40,14 +43,25 @@ public final class Glyphbar implements IXposedHookZygoteInit, IXposedHookInitPac
                 XposedBridge.log("Glyphbar: module path unknown, nothing replaced");
                 return;
             }
-            XModuleResources ours = XModuleResources.createInstance(path, resparam.res);
+            final XModuleResources ours = XModuleResources.createInstance(path, resparam.res);
             int replaced = 0;
             int failed = 0;
             for (Map.Entry<String, Integer> entry : IconMap.INSTANCE.getICONS().entrySet()) {
                 String name = entry.getKey();
                 int id = IconStyle.resolve(ours, entry.getValue().intValue());
                 try {
-                    resparam.res.setReplacement("com.android.systemui", "drawable", name, ours.fwd(id));
+                    final int iconId = id;
+                    final int percent = IconStyle.size(ours, entry.getValue().intValue());
+                    Object replacement = ours.fwd(id);
+                    if (percent != 100) {
+                        replacement = new XResources.DrawableLoader() {
+                            @Override
+                            public Drawable newDrawable(XResources res, int unused) {
+                                return new ScaledIcon(ours.getDrawable(iconId, null).mutate(), percent / 100f);
+                            }
+                        };
+                    }
+                    resparam.res.setReplacement("com.android.systemui", "drawable", name, replacement);
                     replaced++;
                 } catch (Throwable th) {
                     failed++;

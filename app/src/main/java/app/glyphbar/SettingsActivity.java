@@ -47,6 +47,40 @@ public class SettingsActivity extends Activity implements CompoundButton.OnCheck
         linearLayout2.addView(imageView, new LinearLayout.LayoutParams(dp(64.0f), dp(36.0f)));
         updatePreview(i, i2);
         linearLayout.addView(linearLayout2);
+        addSizeSlider(linearLayout, i);
+    }
+
+    private void addSizeSlider(LinearLayout parent, final int i) {
+        final String key = this.keys[i].replace("style_", "size_");
+        int saved = Math.max(70, Math.min(130, prefs().getInt(key, 100)));
+        final TextView label = makeText("Size: " + saved + "%", 14.0f);
+        android.widget.SeekBar slider = new android.widget.SeekBar(this);
+        slider.setMax(12); // 70% to 130% in steps of 5
+        slider.setProgress((saved - 70) / 5);
+        previews[i].setScaleX(saved / 100f);
+        previews[i].setScaleY(saved / 100f);
+        slider.setOnSeekBarChangeListener(new android.widget.SeekBar.OnSeekBarChangeListener() {
+            @Override
+            public void onProgressChanged(android.widget.SeekBar bar, int step, boolean fromUser) {
+                int percent = 70 + step * 5;
+                label.setText("Size: " + percent + "%");
+                previews[i].setScaleX(percent / 100f);
+                previews[i].setScaleY(percent / 100f);
+                if (fromUser) {
+                    prefs().edit().putInt(key, percent).apply();
+                }
+            }
+
+            @Override
+            public void onStartTrackingTouch(android.widget.SeekBar bar) {
+            }
+
+            @Override
+            public void onStopTrackingTouch(android.widget.SeekBar bar) {
+            }
+        });
+        parent.addView(label);
+        parent.addView(slider);
     }
 
     private int dp(float f) {
@@ -130,7 +164,7 @@ public class SettingsActivity extends Activity implements CompoundButton.OnCheck
         addPicker(linearLayout2, 2, "5G icons", names("styles_data"));
         addPicker(linearLayout2, 3, "4G / LTE icons", names("styles_data"));
         addPicker(linearLayout2, 4, "Alarm, sound & DND icons", names("styles_status"));
-        View makeText4 = makeText("Icon styles are applied when SystemUI starts, so reboot (or restart SystemUI) after changing them. Anything without an alternate style keeps the default icon.", 14.0f);
+        View makeText4 = makeText("Icon styles and sizes are applied when SystemUI starts, so reboot (or restart SystemUI) after changing them. Anything without an alternate style keeps the default icon.", 14.0f);
         makeText4.setPadding(0, dp, 0, 0);
         linearLayout2.addView(makeText4);
         scrollView.addView(linearLayout2);
