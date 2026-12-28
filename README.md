@@ -39,7 +39,6 @@ Choose different icon styles for your network indicators, Wi-Fi, signal bars, sy
 5. Open Glyphbar and select your preferred icon and battery styles.
 6. Restart System UI again to apply the changes.
 
-**Upgrading from 1.2:** Uninstall the old version first, because the signing key changed. Your settings will reset.
 
 ## Applying changes
 
