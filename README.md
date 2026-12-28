@@ -7,9 +7,9 @@
   <b>Customize. Personalize. Stand Out.</b>
 </p>
 
-Glyphbar is an LSPosed module that brings alternative status bar icons to Samsung One UI.
+Glyphbar is an LSPosed module that brings alternative status bar icons and battery styles to Samsung One UI.
 
-Choose different icon styles for your network indicators, Wi-Fi, signal bars and system indicators, and give your status bar a look that matches your style.
+Choose different icon styles for your network indicators, Wi-Fi, signal bars, system indicators and battery, and give your status bar a look that matches your style.
 
 ## Features
 
@@ -17,7 +17,12 @@ Choose different icon styles for your network indicators, Wi-Fi, signal bars and
 - Wi-Fi icons: Multiple selectable Wi-Fi indicator designs.
 - Signal bars: Different mobile signal indicator styles.
 - System indicators: Custom alarm, sound and Do Not Disturb icons.
-- Battery percentage: Display the battery percentage inside the battery icon.
+- Battery styles: The original Glyphbar battery plus 26 more, with no separate battery module needed.
+- Battery orientation: Horizontal or vertical versions of the new battery-shaped styles.
+- Battery percentage: Show it inside or beside the battery, or turn it off, and adjust its size.
+- Outlines: Switches for the battery outline and percentage outline on supported new styles.
+- Battery colors: Custom level thresholds, level colors and charging color.
+- Extras: Adjustable battery size, a charging bolt switch and a Restart System UI button.
 
 ## Requirements
 
@@ -31,16 +36,20 @@ Choose different icon styles for your network indicators, Wi-Fi, signal bars and
 2. Open LSPosed and activate Glyphbar.
 3. Select System UI in the module scope.
 4. Restart System UI or reboot your device.
-5. Open Glyphbar and select your preferred icon styles.
+5. Open Glyphbar and select your preferred icon and battery styles.
 6. Restart System UI again to apply the changes.
+
+**Upgrading from 1.2:** Uninstall the old version first, because the signing key changed. Your settings will reset.
 
 ## Applying changes
 
-Icon styles are applied when System UI starts. Restart System UI after changing styles.
+Icon styles and sizes are applied when System UI starts. Restart System UI after changing them.
 
 Anything without an alternative style retains its default appearance.
 
-Battery percentage customization takes effect when the battery icon redraws, such as after a battery-level change or System UI restart.
+Battery changes take effect when the battery icon redraws, such as when you pull down the notification shade. If a change does not show, tap **Restart System UI** at the bottom of the app (needs root).
+
+To use your own colors on the original battery, turn on **Custom colors for the default battery**.
 
 ## Uninstallation
 

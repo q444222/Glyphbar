@@ -1,0 +1,88 @@
+.class Lapp/glyphbar/ChargingRippleHook$3;
+.super Ljava/lang/Object;
+.source "ChargingRippleHook.java"
+
+# interfaces
+.implements Landroid/view/View$OnAttachStateChangeListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lapp/glyphbar/ChargingRippleHook;->startRipple()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lapp/glyphbar/ChargingRippleHook;
+
+.field final synthetic val$view:Lapp/glyphbar/GlyphRippleView;
+
+.field final synthetic val$windowManager2:Landroid/view/WindowManager;
+
+
+# direct methods
+.method constructor <init>(Lapp/glyphbar/ChargingRippleHook;Landroid/view/WindowManager;Lapp/glyphbar/GlyphRippleView;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    .prologue
+    .line 151
+    iput-object p1, p0, Lapp/glyphbar/ChargingRippleHook$3;->this$0:Lapp/glyphbar/ChargingRippleHook;
+
+    iput-object p2, p0, Lapp/glyphbar/ChargingRippleHook$3;->val$windowManager2:Landroid/view/WindowManager;
+
+    iput-object p3, p0, Lapp/glyphbar/ChargingRippleHook$3;->val$view:Lapp/glyphbar/GlyphRippleView;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onViewAttachedToWindow(Landroid/view/View;)V
+    .locals 3
+
+    .prologue
+    .line 154
+    const-string v0, "v"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 155
+    invoke-virtual {p1, p0}, Landroid/view/View;->removeOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
+
+    .line 156
+    sget-object v0, Lapp/glyphbar/ChargingRippleHook;->INSTANCE:Lapp/glyphbar/ChargingRippleHook;
+
+    iget-object v1, p0, Lapp/glyphbar/ChargingRippleHook$3;->val$windowManager2:Landroid/view/WindowManager;
+
+    iget-object v2, p0, Lapp/glyphbar/ChargingRippleHook$3;->val$view:Lapp/glyphbar/GlyphRippleView;
+
+    invoke-virtual {v0, v1, v2}, Lapp/glyphbar/ChargingRippleHook;->play(Landroid/view/WindowManager;Lapp/glyphbar/GlyphRippleView;)V
+
+    .line 157
+    return-void
+.end method
+
+.method public onViewDetachedFromWindow(Landroid/view/View;)V
+    .locals 1
+
+    .prologue
+    .line 161
+    const-string v0, "v"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 162
+    return-void
+.end method
