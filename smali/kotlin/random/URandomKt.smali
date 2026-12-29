@@ -1,0 +1,882 @@
+.class public final Lkotlin/random/URandomKt;
+.super Ljava/lang/Object;
+.source "URandom.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/SourceDebugExtension;
+    value = "SMAP\nURandom.kt\nKotlin\n*S Kotlin\n*F\n+ 1 URandom.kt\nkotlin/random/URandomKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,155:1\n1#2:156\n*E\n"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000>\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0008\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0005\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0004\n\u0002\u0010\u0008\n\u0002\u0008\u0006\n\u0002\u0010\u0002\n\u0002\u0008\u0006\u001a\u0011\u0010\u0000\u001a\u00020\u0001*\u00020\u0002H\u0007\u00a2\u0006\u0002\u0010\u0003\u001a\u001b\u0010\u0000\u001a\u00020\u0001*\u00020\u00022\u0006\u0010\u0004\u001a\u00020\u0001H\u0007\u00a2\u0006\u0004\u0008\u0005\u0010\u0006\u001a#\u0010\u0000\u001a\u00020\u0001*\u00020\u00022\u0006\u0010\u0007\u001a\u00020\u00012\u0006\u0010\u0004\u001a\u00020\u0001H\u0007\u00a2\u0006\u0004\u0008\u0008\u0010\t\u001a\u0019\u0010\u0000\u001a\u00020\u0001*\u00020\u00022\u0006\u0010\n\u001a\u00020\u000bH\u0007\u00a2\u0006\u0002\u0010\u000c\u001a\u0011\u0010\r\u001a\u00020\u000e*\u00020\u0002H\u0007\u00a2\u0006\u0002\u0010\u000f\u001a\u001b\u0010\r\u001a\u00020\u000e*\u00020\u00022\u0006\u0010\u0004\u001a\u00020\u000eH\u0007\u00a2\u0006\u0004\u0008\u0010\u0010\u0011\u001a#\u0010\r\u001a\u00020\u000e*\u00020\u00022\u0006\u0010\u0007\u001a\u00020\u000e2\u0006\u0010\u0004\u001a\u00020\u000eH\u0007\u00a2\u0006\u0004\u0008\u0012\u0010\u0013\u001a\u0019\u0010\r\u001a\u00020\u000e*\u00020\u00022\u0006\u0010\n\u001a\u00020\u0014H\u0007\u00a2\u0006\u0002\u0010\u0015\u001a\u001b\u0010\u0016\u001a\u00020\u0017*\u00020\u00022\u0006\u0010\u0018\u001a\u00020\u0017H\u0007\u00a2\u0006\u0004\u0008\u0019\u0010\u001a\u001a\u0019\u0010\u0016\u001a\u00020\u0017*\u00020\u00022\u0006\u0010\u001b\u001a\u00020\u001cH\u0007\u00a2\u0006\u0002\u0010\u001d\u001a/\u0010\u0016\u001a\u00020\u0017*\u00020\u00022\u0006\u0010\u0018\u001a\u00020\u00172\u0008\u0008\u0002\u0010\u001e\u001a\u00020\u001c2\u0008\u0008\u0002\u0010\u001f\u001a\u00020\u001cH\u0007\u00a2\u0006\u0004\u0008 \u0010!\u001a\u001f\u0010\"\u001a\u00020#2\u0006\u0010\u0007\u001a\u00020\u00012\u0006\u0010\u0004\u001a\u00020\u0001H\u0000\u00a2\u0006\u0004\u0008$\u0010%\u001a\u001f\u0010&\u001a\u00020#2\u0006\u0010\u0007\u001a\u00020\u000e2\u0006\u0010\u0004\u001a\u00020\u000eH\u0000\u00a2\u0006\u0004\u0008\'\u0010(\u00a8\u0006)"
+    }
+    d2 = {
+        "nextUInt",
+        "Lkotlin/UInt;",
+        "Lkotlin/random/Random;",
+        "(Lkotlin/random/Random;)I",
+        "until",
+        "nextUInt-qCasIEU",
+        "(Lkotlin/random/Random;I)I",
+        "from",
+        "nextUInt-a8DCA5k",
+        "(Lkotlin/random/Random;II)I",
+        "range",
+        "Lkotlin/ranges/UIntRange;",
+        "(Lkotlin/random/Random;Lkotlin/ranges/UIntRange;)I",
+        "nextULong",
+        "Lkotlin/ULong;",
+        "(Lkotlin/random/Random;)J",
+        "nextULong-V1Xi4fY",
+        "(Lkotlin/random/Random;J)J",
+        "nextULong-jmpaW-c",
+        "(Lkotlin/random/Random;JJ)J",
+        "Lkotlin/ranges/ULongRange;",
+        "(Lkotlin/random/Random;Lkotlin/ranges/ULongRange;)J",
+        "nextUBytes",
+        "Lkotlin/UByteArray;",
+        "array",
+        "nextUBytes-EVgfTAA",
+        "(Lkotlin/random/Random;[B)[B",
+        "size",
+        "",
+        "(Lkotlin/random/Random;I)[B",
+        "fromIndex",
+        "toIndex",
+        "nextUBytes-Wvrt4B4",
+        "(Lkotlin/random/Random;[BII)[B",
+        "checkUIntRangeBounds",
+        "",
+        "checkUIntRangeBounds-J1ME1BU",
+        "(II)V",
+        "checkULongRangeBounds",
+        "checkULongRangeBounds-eb3DHEI",
+        "(JJ)V",
+        "kotlin-stdlib"
+    }
+    k = 0x2
+    mv = {
+        0x2,
+        0x1,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+.annotation build Lkotlin/jvm/internal/SourceDebugExtension;
+    value = {
+        "SMAP\nURandom.kt\nKotlin\n*S Kotlin\n*F\n+ 1 URandom.kt\nkotlin/random/URandomKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,155:1\n1#2:156\n*E\n"
+    }
+.end annotation
+
+
+# direct methods
+.method public static final checkUIntRangeBounds-J1ME1BU(II)V
+    .locals 3
+    .param p0, "from"    # I
+    .param p1, "until"    # I
+
+    .prologue
+    .line 153
+    invoke-static {p1, p0}, Ljava/lang/Integer;->compareUnsigned(II)I
+
+    move-result v1
+
+    if-lez v1, :cond_0
+
+    const/4 v1, 0x1
+
+    :goto_0
+    if-nez v1, :cond_1
+
+    .line 156
+    const/4 v0, 0x0
+
+    .line 153
+    .local v0, "$i$a$-require-URandomKt$checkUIntRangeBounds$1":I
+    invoke-static {p0}, Lkotlin/UInt;->box-impl(I)Lkotlin/UInt;
+
+    move-result-object v1
+
+    invoke-static {p1}, Lkotlin/UInt;->box-impl(I)Lkotlin/UInt;
+
+    move-result-object v2
+
+    invoke-static {v1, v2}, Lkotlin/random/RandomKt;->boundsErrorMessage(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    new-instance v2, Ljava/lang/IllegalArgumentException;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v2, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v2
+
+    .end local v0    # "$i$a$-require-URandomKt$checkUIntRangeBounds$1":I
+    :cond_0
+    const/4 v1, 0x0
+
+    goto :goto_0
+
+    :cond_1
+    return-void
+.end method
+
+.method public static final checkULongRangeBounds-eb3DHEI(JJ)V
+    .locals 4
+    .param p0, "from"    # J
+    .param p2, "until"    # J
+
+    .prologue
+    .line 154
+    invoke-static {p2, p3, p0, p1}, Ljava/lang/Long;->compareUnsigned(JJ)I
+
+    move-result v1
+
+    if-lez v1, :cond_0
+
+    const/4 v1, 0x1
+
+    :goto_0
+    if-nez v1, :cond_1
+
+    .line 156
+    const/4 v0, 0x0
+
+    .line 154
+    .local v0, "$i$a$-require-URandomKt$checkULongRangeBounds$1":I
+    invoke-static {p0, p1}, Lkotlin/ULong;->box-impl(J)Lkotlin/ULong;
+
+    move-result-object v1
+
+    invoke-static {p2, p3}, Lkotlin/ULong;->box-impl(J)Lkotlin/ULong;
+
+    move-result-object v2
+
+    invoke-static {v1, v2}, Lkotlin/random/RandomKt;->boundsErrorMessage(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    new-instance v2, Ljava/lang/IllegalArgumentException;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v2, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v2
+
+    .end local v0    # "$i$a$-require-URandomKt$checkULongRangeBounds$1":I
+    :cond_0
+    const/4 v1, 0x0
+
+    goto :goto_0
+
+    :cond_1
+    return-void
+.end method
+
+.method public static final nextUBytes(Lkotlin/random/Random;I)[B
+    .locals 1
+    .param p0, "$this$nextUBytes"    # Lkotlin/random/Random;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p1, "size"    # I
+    .annotation build Lkotlin/ExperimentalUnsignedTypes;
+    .end annotation
+
+    .annotation build Lkotlin/SinceKotlin;
+        version = "1.3"
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .prologue
+    const-string v0, "<this>"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 138
+    invoke-virtual {p0, p1}, Lkotlin/random/Random;->nextBytes(I)[B
+
+    move-result-object v0
+
+    invoke-static {v0}, Lkotlin/UByteArray;->constructor-impl([B)[B
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static final nextUBytes-EVgfTAA(Lkotlin/random/Random;[B)[B
+    .locals 1
+    .param p0, "$this$nextUBytes_u2dEVgfTAA"    # Lkotlin/random/Random;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p1, "array"    # [B
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Lkotlin/ExperimentalUnsignedTypes;
+    .end annotation
+
+    .annotation build Lkotlin/SinceKotlin;
+        version = "1.3"
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .prologue
+    const-string v0, "$this$nextUBytes"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "array"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 129
+    invoke-virtual {p0, p1}, Lkotlin/random/Random;->nextBytes([B)[B
+
+    .line 130
+    return-object p1
+.end method
+
+.method public static final nextUBytes-Wvrt4B4(Lkotlin/random/Random;[BII)[B
+    .locals 1
+    .param p0, "$this$nextUBytes_u2dWvrt4B4"    # Lkotlin/random/Random;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p1, "array"    # [B
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2, "fromIndex"    # I
+    .param p3, "toIndex"    # I
+    .annotation build Lkotlin/ExperimentalUnsignedTypes;
+    .end annotation
+
+    .annotation build Lkotlin/SinceKotlin;
+        version = "1.3"
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .prologue
+    const-string v0, "$this$nextUBytes"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "array"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 148
+    invoke-virtual {p0, p1, p2, p3}, Lkotlin/random/Random;->nextBytes([BII)[B
+
+    .line 149
+    return-object p1
+.end method
+
+.method public static synthetic nextUBytes-Wvrt4B4$default(Lkotlin/random/Random;[BIIILjava/lang/Object;)[B
+    .locals 1
+
+    .prologue
+    .line 145
+    and-int/lit8 v0, p4, 0x2
+
+    if-eqz v0, :cond_0
+
+    .line 147
+    const/4 p2, 0x0
+
+    .line 145
+    :cond_0
+    and-int/lit8 v0, p4, 0x4
+
+    if-eqz v0, :cond_1
+
+    .line 147
+    invoke-static {p1}, Lkotlin/UByteArray;->getSize-impl([B)I
+
+    move-result p3
+
+    .line 145
+    :cond_1
+    invoke-static {p0, p1, p2, p3}, Lkotlin/random/URandomKt;->nextUBytes-Wvrt4B4(Lkotlin/random/Random;[BII)[B
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static final nextUInt(Lkotlin/random/Random;)I
+    .locals 1
+    .param p0, "$this$nextUInt"    # Lkotlin/random/Random;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Lkotlin/SinceKotlin;
+        version = "1.5"
+    .end annotation
+
+    .annotation build Lkotlin/WasExperimental;
+        markerClass = {
+            Lkotlin/ExperimentalUnsignedTypes;
+        }
+    .end annotation
+
+    .prologue
+    const-string v0, "<this>"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 16
+    invoke-virtual {p0}, Lkotlin/random/Random;->nextInt()I
+
+    move-result v0
+
+    invoke-static {v0}, Lkotlin/UInt;->constructor-impl(I)I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public static final nextUInt(Lkotlin/random/Random;Lkotlin/ranges/UIntRange;)I
+    .locals 3
+    .param p0, "$this$nextUInt"    # Lkotlin/random/Random;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p1, "range"    # Lkotlin/ranges/UIntRange;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Lkotlin/SinceKotlin;
+        version = "1.5"
+    .end annotation
+
+    .annotation build Lkotlin/WasExperimental;
+        markerClass = {
+            Lkotlin/ExperimentalUnsignedTypes;
+        }
+    .end annotation
+
+    .prologue
+    const-string v0, "<this>"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "range"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 58
+    nop
+
+    .line 59
+    invoke-virtual {p1}, Lkotlin/ranges/UIntRange;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "Cannot get random in empty range: "
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    .line 60
+    :cond_0
+    invoke-virtual {p1}, Lkotlin/ranges/UIntRange;->getLast-pVg5ArA()I
+
+    move-result v0
+
+    const/4 v1, -0x1
+
+    invoke-static {v0, v1}, Ljava/lang/Integer;->compareUnsigned(II)I
+
+    move-result v0
+
+    if-gez v0, :cond_1
+
+    invoke-virtual {p1}, Lkotlin/ranges/UIntRange;->getFirst-pVg5ArA()I
+
+    move-result v0
+
+    invoke-virtual {p1}, Lkotlin/ranges/UIntRange;->getLast-pVg5ArA()I
+
+    move-result v1
+
+    add-int/lit8 v1, v1, 0x1
+
+    invoke-static {v1}, Lkotlin/UInt;->constructor-impl(I)I
+
+    move-result v1
+
+    invoke-static {p0, v0, v1}, Lkotlin/random/URandomKt;->nextUInt-a8DCA5k(Lkotlin/random/Random;II)I
+
+    move-result v0
+
+    .line 63
+    :goto_0
+    return v0
+
+    .line 61
+    :cond_1
+    invoke-virtual {p1}, Lkotlin/ranges/UIntRange;->getFirst-pVg5ArA()I
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    invoke-static {v0, v1}, Ljava/lang/Integer;->compareUnsigned(II)I
+
+    move-result v0
+
+    if-lez v0, :cond_2
+
+    invoke-virtual {p1}, Lkotlin/ranges/UIntRange;->getFirst-pVg5ArA()I
+
+    move-result v0
+
+    add-int/lit8 v0, v0, -0x1
+
+    invoke-static {v0}, Lkotlin/UInt;->constructor-impl(I)I
+
+    move-result v0
+
+    invoke-virtual {p1}, Lkotlin/ranges/UIntRange;->getLast-pVg5ArA()I
+
+    move-result v1
+
+    invoke-static {p0, v0, v1}, Lkotlin/random/URandomKt;->nextUInt-a8DCA5k(Lkotlin/random/Random;II)I
+
+    move-result v0
+
+    add-int/lit8 v0, v0, 0x1
+
+    invoke-static {v0}, Lkotlin/UInt;->constructor-impl(I)I
+
+    move-result v0
+
+    goto :goto_0
+
+    .line 62
+    :cond_2
+    invoke-static {p0}, Lkotlin/random/URandomKt;->nextUInt(Lkotlin/random/Random;)I
+
+    move-result v0
+
+    goto :goto_0
+.end method
+
+.method public static final nextUInt-a8DCA5k(Lkotlin/random/Random;II)I
+    .locals 5
+    .param p0, "$this$nextUInt_u2da8DCA5k"    # Lkotlin/random/Random;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p1, "from"    # I
+    .param p2, "until"    # I
+    .annotation build Lkotlin/SinceKotlin;
+        version = "1.5"
+    .end annotation
+
+    .annotation build Lkotlin/WasExperimental;
+        markerClass = {
+            Lkotlin/ExperimentalUnsignedTypes;
+        }
+    .end annotation
+
+    .prologue
+    const/high16 v4, -0x80000000
+
+    const-string v3, "$this$nextUInt"
+
+    invoke-static {p0, v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 39
+    invoke-static {p1, p2}, Lkotlin/random/URandomKt;->checkUIntRangeBounds-J1ME1BU(II)V
+
+    .line 41
+    xor-int v0, p1, v4
+
+    .line 42
+    .local v0, "signedFrom":I
+    xor-int v2, p2, v4
+
+    .line 44
+    .local v2, "signedUntil":I
+    invoke-virtual {p0, v0, v2}, Lkotlin/random/Random;->nextInt(II)I
+
+    move-result v3
+
+    xor-int v1, v3, v4
+
+    .line 45
+    .local v1, "signedResult":I
+    invoke-static {v1}, Lkotlin/UInt;->constructor-impl(I)I
+
+    move-result v3
+
+    return v3
+.end method
+
+.method public static final nextUInt-qCasIEU(Lkotlin/random/Random;I)I
+    .locals 1
+    .param p0, "$this$nextUInt_u2dqCasIEU"    # Lkotlin/random/Random;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p1, "until"    # I
+    .annotation build Lkotlin/SinceKotlin;
+        version = "1.5"
+    .end annotation
+
+    .annotation build Lkotlin/WasExperimental;
+        markerClass = {
+            Lkotlin/ExperimentalUnsignedTypes;
+        }
+    .end annotation
+
+    .prologue
+    const-string v0, "$this$nextUInt"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 27
+    const/4 v0, 0x0
+
+    invoke-static {p0, v0, p1}, Lkotlin/random/URandomKt;->nextUInt-a8DCA5k(Lkotlin/random/Random;II)I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public static final nextULong(Lkotlin/random/Random;)J
+    .locals 2
+    .param p0, "$this$nextULong"    # Lkotlin/random/Random;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Lkotlin/SinceKotlin;
+        version = "1.5"
+    .end annotation
+
+    .annotation build Lkotlin/WasExperimental;
+        markerClass = {
+            Lkotlin/ExperimentalUnsignedTypes;
+        }
+    .end annotation
+
+    .prologue
+    const-string v0, "<this>"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 72
+    invoke-virtual {p0}, Lkotlin/random/Random;->nextLong()J
+
+    move-result-wide v0
+
+    invoke-static {v0, v1}, Lkotlin/ULong;->constructor-impl(J)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public static final nextULong(Lkotlin/random/Random;Lkotlin/ranges/ULongRange;)J
+    .locals 8
+    .param p0, "$this$nextULong"    # Lkotlin/random/Random;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p1, "range"    # Lkotlin/ranges/ULongRange;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Lkotlin/SinceKotlin;
+        version = "1.5"
+    .end annotation
+
+    .annotation build Lkotlin/WasExperimental;
+        markerClass = {
+            Lkotlin/ExperimentalUnsignedTypes;
+        }
+    .end annotation
+
+    .prologue
+    const-wide v6, 0xffffffffL
+
+    const/4 v4, 0x1
+
+    const-string v0, "<this>"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "range"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 114
+    nop
+
+    .line 115
+    invoke-virtual {p1}, Lkotlin/ranges/ULongRange;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "Cannot get random in empty range: "
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    .line 116
+    :cond_0
+    invoke-virtual {p1}, Lkotlin/ranges/ULongRange;->getLast-s-VKNKU()J
+
+    move-result-wide v0
+
+    const-wide/16 v2, -0x1
+
+    invoke-static {v0, v1, v2, v3}, Ljava/lang/Long;->compareUnsigned(JJ)I
+
+    move-result v0
+
+    if-gez v0, :cond_1
+
+    invoke-virtual {p1}, Lkotlin/ranges/ULongRange;->getFirst-s-VKNKU()J
+
+    move-result-wide v0
+
+    invoke-virtual {p1}, Lkotlin/ranges/ULongRange;->getLast-s-VKNKU()J
+
+    move-result-wide v2
+
+    int-to-long v4, v4
+
+    and-long/2addr v4, v6
+
+    invoke-static {v4, v5}, Lkotlin/ULong;->constructor-impl(J)J
+
+    move-result-wide v4
+
+    add-long/2addr v2, v4
+
+    invoke-static {v2, v3}, Lkotlin/ULong;->constructor-impl(J)J
+
+    move-result-wide v2
+
+    invoke-static {p0, v0, v1, v2, v3}, Lkotlin/random/URandomKt;->nextULong-jmpaW-c(Lkotlin/random/Random;JJ)J
+
+    move-result-wide v0
+
+    .line 119
+    :goto_0
+    return-wide v0
+
+    .line 117
+    :cond_1
+    invoke-virtual {p1}, Lkotlin/ranges/ULongRange;->getFirst-s-VKNKU()J
+
+    move-result-wide v0
+
+    const-wide/16 v2, 0x0
+
+    invoke-static {v0, v1, v2, v3}, Ljava/lang/Long;->compareUnsigned(JJ)I
+
+    move-result v0
+
+    if-lez v0, :cond_2
+
+    invoke-virtual {p1}, Lkotlin/ranges/ULongRange;->getFirst-s-VKNKU()J
+
+    move-result-wide v0
+
+    int-to-long v2, v4
+
+    and-long/2addr v2, v6
+
+    invoke-static {v2, v3}, Lkotlin/ULong;->constructor-impl(J)J
+
+    move-result-wide v2
+
+    sub-long/2addr v0, v2
+
+    invoke-static {v0, v1}, Lkotlin/ULong;->constructor-impl(J)J
+
+    move-result-wide v0
+
+    invoke-virtual {p1}, Lkotlin/ranges/ULongRange;->getLast-s-VKNKU()J
+
+    move-result-wide v2
+
+    invoke-static {p0, v0, v1, v2, v3}, Lkotlin/random/URandomKt;->nextULong-jmpaW-c(Lkotlin/random/Random;JJ)J
+
+    move-result-wide v0
+
+    int-to-long v2, v4
+
+    and-long/2addr v2, v6
+
+    invoke-static {v2, v3}, Lkotlin/ULong;->constructor-impl(J)J
+
+    move-result-wide v2
+
+    add-long/2addr v0, v2
+
+    invoke-static {v0, v1}, Lkotlin/ULong;->constructor-impl(J)J
+
+    move-result-wide v0
+
+    goto :goto_0
+
+    .line 118
+    :cond_2
+    invoke-static {p0}, Lkotlin/random/URandomKt;->nextULong(Lkotlin/random/Random;)J
+
+    move-result-wide v0
+
+    goto :goto_0
+.end method
+
+.method public static final nextULong-V1Xi4fY(Lkotlin/random/Random;J)J
+    .locals 3
+    .param p0, "$this$nextULong_u2dV1Xi4fY"    # Lkotlin/random/Random;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p1, "until"    # J
+    .annotation build Lkotlin/SinceKotlin;
+        version = "1.5"
+    .end annotation
+
+    .annotation build Lkotlin/WasExperimental;
+        markerClass = {
+            Lkotlin/ExperimentalUnsignedTypes;
+        }
+    .end annotation
+
+    .prologue
+    const-string v0, "$this$nextULong"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 83
+    const-wide/16 v0, 0x0
+
+    invoke-static {p0, v0, v1, p1, p2}, Lkotlin/random/URandomKt;->nextULong-jmpaW-c(Lkotlin/random/Random;JJ)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public static final nextULong-jmpaW-c(Lkotlin/random/Random;JJ)J
+    .locals 11
+    .param p0, "$this$nextULong_u2djmpaW_u2dc"    # Lkotlin/random/Random;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p1, "from"    # J
+    .param p3, "until"    # J
+    .annotation build Lkotlin/SinceKotlin;
+        version = "1.5"
+    .end annotation
+
+    .annotation build Lkotlin/WasExperimental;
+        markerClass = {
+            Lkotlin/ExperimentalUnsignedTypes;
+        }
+    .end annotation
+
+    .prologue
+    const-wide/high16 v8, -0x8000000000000000L
+
+    const-string v6, "$this$nextULong"
+
+    invoke-static {p0, v6}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 95
+    invoke-static {p1, p2, p3, p4}, Lkotlin/random/URandomKt;->checkULongRangeBounds-eb3DHEI(JJ)V
+
+    .line 97
+    xor-long v0, p1, v8
+
+    .line 98
+    .local v0, "signedFrom":J
+    xor-long v4, p3, v8
+
+    .line 100
+    .local v4, "signedUntil":J
+    invoke-virtual {p0, v0, v1, v4, v5}, Lkotlin/random/Random;->nextLong(JJ)J
+
+    move-result-wide v6
+
+    xor-long v2, v6, v8
+
+    .line 101
+    .local v2, "signedResult":J
+    invoke-static {v2, v3}, Lkotlin/ULong;->constructor-impl(J)J
+
+    move-result-wide v6
+
+    return-wide v6
+.end method
